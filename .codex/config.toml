@@ -1,0 +1,3 @@
+[mcp_servers.order]
+command = ".venv/bin/python"
+args = ["mcp_server/orders_mcp.py"]
